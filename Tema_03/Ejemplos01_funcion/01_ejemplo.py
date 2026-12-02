@@ -1,5 +1,12 @@
 # Haz una pregunta tipo test con 4 respuestas posibles indicando la correcta
 
+# ¿Qué ocurre al ejecutar build_cpu(vendor='AMD', 8, 2.7)?
+
+# a) Se crea la CPU correctamente con 8 núcleos y 2.7 GHz.
+# b) Python lanza un SyntaxError porque un argumento posicional va después de uno nominal.  <-- La correcta
+# c) Python lanza un TypeError porque faltan argumentos.
+# d) Python ignora vendor y usa el valor por defecto.
+
 
 def saludar():
     print('Hola mundo')
