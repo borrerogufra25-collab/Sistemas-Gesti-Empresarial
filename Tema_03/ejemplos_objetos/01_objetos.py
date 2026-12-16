@@ -1,11 +1,3 @@
-"""
-APUNTES: OBJETOS Y CLASES (Aprende Python, cap. 6.2)
-====================================================
-Programación orientada a objetos (POO / OOP): intro, clases, objetos,
-métodos, atributos, __init__ y acceso directo.
-Ejecuta el archivo entero para ver la salida de todos los ejemplos.
-"""
-
 # ---------------------------------------------------------------------------
 # 1. PROGRAMACIÓN ORIENTADA A OBJETOS
 # ---------------------------------------------------------------------------
