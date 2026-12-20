@@ -2,9 +2,13 @@
 # alguna de las palabras prohibidas (ignorando mayúsculas/minúsculas), y False en caso contrario.
 
 
-def es_span(asunto: str, *palabras_prohibidas: str):
+def es_spam(asunto: str, *palabras_prohibidas: str):
+    asunto = asunto.lower()
+    for palabra in palabras_prohibidas:
+        if palabra.lower() in asunto:
+            return True
+    return False
 
-    if palabras_prohibidas in asunto:
-        True
-    else:
-        False
+
+print(es_spam('Gana DINERO fácil', 'dinero', 'oferta'))
+print(es_spam('Reunión de equipo', 'dinero', 'oferta'))

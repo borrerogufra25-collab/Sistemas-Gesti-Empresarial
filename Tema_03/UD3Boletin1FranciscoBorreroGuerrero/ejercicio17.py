@@ -9,3 +9,7 @@ def normalizar_usuario(nombre: str):
     nombre = nombre.strip()
     nombre = nombre.replace(" ", "_")
     nombre = nombre.lower()
+    return nombre
+
+
+print(normalizar_usuario(' Juan Pérez López '))
